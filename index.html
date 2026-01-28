@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Awantura o Kasę</title>
+    <link href="style.css" rel="stylesheet">
+    <script src="teams.js"></script>
+    <script src="rounds.js"></script>
+    <script src="questions_db.js"></script>
+</head>
+<body>
+    <div id="respec" onclick="respec()">
+        New Game+
+    </div>
+    <div id="container">
+        <div id="top">
+            <h1>Ile jest drużyn?</h1>
+            <div style="width: 360px; margin: auto">
+                <div class="teams_b line" onclick="naming(3)">
+                    3
+                </div>
+                <div class="teams_b line" onclick="naming(4)">
+                    4
+                </div>
+                <div class="teams_b line" onclick="naming(5)">
+                    5
+                </div>
+                <div style="clear: both"></div>
+            </div>
+        </div>
+        <div id="bottom">
+            <script>
+                //draw_bot(5);
+            </script>
+        </div>
+    </div>
+</body>
+</html>

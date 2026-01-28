@@ -1,0 +1,265 @@
+body{
+    background-color: cadetblue;
+    font-family: Verdana;
+}
+
+h1{
+    padding: 50px 0;
+}
+
+input{
+    height: 20px;
+}
+
+#respec{
+    position: absolute;
+    font-size: 10px;
+    padding: 10px;
+    background-color: brown;
+    color: white;
+}
+
+#respec:hover{
+    background-color: rgb(99, 23, 23);
+    color:whitesmoke;
+    cursor: pointer;
+}
+
+#container{
+    width: 1000px;
+    margin: auto;
+    text-align: center;
+    background-color: burlywood;
+    color: brown;
+}
+
+#top{
+    width: 100%;
+    height: 450px;
+    text-align: center;
+}
+
+#categories{
+    width: 991px;
+    margin: auto;
+}
+
+#team_name{
+    height: 60px;
+    width: fit-content;
+    margin: auto;
+}
+
+#start{
+    width: 160px;
+    height: 80px;
+    line-height: 80px;
+    font-size: 40px;
+    text-align: center;
+    margin: auto;
+    background-color: firebrick;
+    color: white;
+}
+
+#start:hover{
+    background-color: darkred;
+    color: antiquewhite;
+    cursor: pointer;
+}
+
+#q_text{
+    width: 80%;
+    height: 150px;
+    margin: auto;
+    padding-top: 80px;
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#bottom{
+    width: 100%;
+    height: 195px;
+    background-color: rgb(34, 34, 34);
+}
+
+.category{
+    width: 195px;
+    height: 120px;
+    line-height: 120px;
+    font-size: 25px;
+    border: solid brown 2px;
+}
+
+.cat1{
+    background-color: rgb(201, 7, 7);
+    color: rgb(255, 255, 255);
+}
+
+.cat-1{
+    background-color: rgb(212, 85, 53);
+    color: rgb(255, 255, 255);
+}
+
+.cat1:hover{
+    background-color: brown;
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+.cat-1:hover{
+    background-color: brown;
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+.exhaust{
+    background-color: brown;
+    color: whitesmoke;
+}
+
+.hint_op{
+    width:50%;
+    height: 40px;
+    line-height: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    float: left;
+}
+
+.butt{
+    width: 160px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 20px;
+    text-align: center;
+    margin: 10px auto;
+    background-color: firebrick;
+    color: white;
+}
+
+.butt:hover{
+    background-color: darkred;
+    color: antiquewhite;
+    cursor: pointer;
+}
+
+.t_name{
+    margin: 0 5px;
+}
+
+.teams_b{
+    background-color: firebrick;
+    color: white;
+    font-size: 50px;
+    line-height: 70px;
+    text-align: center;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin: 25px;
+}
+
+.teams_b:hover{
+    background-color: darkred;
+    color: antiquewhite;
+    cursor: pointer;
+}
+
+.team{
+    width: 160px;
+    height: 100%;
+    text-align: center;
+}
+
+.bet{
+    width: 100% -4px;
+    height: 40px;
+    font-size: 25px;
+    line-height: 40px;
+    background-color: rgb(55, 55, 55);
+    color: azure;
+    border: dashed azure 2px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.name{
+    width: 100% -4px;
+    height: 40px;
+    font-size: 20px;
+    line-height: 40px;
+    color:azure;
+    text-align: center;
+    border: solid #106335 2px;
+    border-width: 4px 2px;
+}
+
+.balance{
+    width: 100% -4px;
+    height: 40px;
+    font-size: 20px;
+    line-height: 40px;
+    background-color: #707070;
+    color: azure;
+    border: solid azure 2px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.upbet{
+    width: 100% -4px;
+    height: 20px;
+    font-size: 14px;
+    line-height: 20px;
+    background-color: rgb(208, 208, 208);
+    color: rgb(115, 115, 115);
+    border: solid rgb(115,115,115) 2px;
+    text-align: center;
+}
+
+.upbet:hover{
+    background-color: rgb(186, 186, 186);
+    color: rgb(80, 80, 80);
+    border-color: rgb(80, 80, 80);
+    cursor: pointer;
+}
+
+.vabank{
+    width: 100% -4px;
+    height: 20px;
+    font-size: 14px;
+    line-height: 20px;
+    background-color: rgb(15, 15, 152);
+    color: rgb(255, 219, 12);
+    border: solid rgb(255, 219, 12) 2px;
+    text-align: center;
+}
+
+.vabank:hover{
+    background-color: rgb(4, 4, 100);
+    color: rgb(185, 157, 2);
+    border-color: rgb(185, 157, 2);
+    cursor: pointer;
+}
+
+.line{
+    float: left;
+}
+
+.l{
+    float: left;
+    border-right: solid brown 1px;
+    width: 10%-1px;
+}
+
+.r{
+    float: right;
+    width: 90%;
+    text-align: center;
+}
+
+.stopper{
+    clear: both;
+}
